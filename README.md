@@ -1,6 +1,6 @@
 # Syeda Malika Zainab Kazmi
 
-**Aspiring AI Engineer** | LLM agents & efficient fine-tuning
+**Aspiring Agentic AI Engineer** | LLM agents & efficient fine-tuning
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syeda-malika-zainab-kazmi-275563442)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@gmail.com)
