@@ -360,4 +360,4 @@ Profile language
 English
 
 Public profile & URL
-www.linkedin.com/in/syeda-malika-zainab-kazmi-275563442) · [Email](mailto:your-email@example.com) · [Portfolio](https://github.com/smalikazainab/my-portfolio)
+[Linkedin](www.linkedin.com/in/syeda-malika-zainab-kazmi-275563442) · [Email](mailto:s.malikazainab@gmail.com) · [Portfolio](https://github.com/smalikazainab/my-portfolio)
